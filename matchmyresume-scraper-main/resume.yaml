@@ -1,0 +1,60 @@
+name: Ayush Singh
+title: Aspiring Data Engineer
+
+contact:
+  email: singh.ayush2804@gmail.com
+  phone: "+91 9811849366"
+  location: Delhi, India
+  links:
+    - label: GitHub
+      url: https://github.com/Ayush Singh
+    - label: LinkedIn
+      url: https://www.linkedin.com/in/ayushsingh/
+    - label: Twitter
+      url: https://twitter.com/AyushSingh/
+
+summary: |
+  A highly motivated and enthusiastic second-year Computer Science and Engineering student at Thapar University, deeply passionate about leveraging technology to solve complex problems. Eager to contribute to a dynamic team and gain practical experience in the field of data engineering. Possesses a strong foundation in programming and web development, with hands-on experience in building data pipelines and applications. I am very eager to learn and apply new technologies in a fast-paced, results-driven environment, with the aim of becoming a proficient data engineer. I am particularly interested in working with open-source technologies and big data platforms, and I'm keen to contribute to projects that involve data processing, monitoring, and deployment on both cloud and on-premises platforms.
+
+skills:
+  - Python # Key language for data pipelines
+  - JavaScript # Useful for web-based interfaces and data visualization
+  - Next.js # Key framework for building web apps and API interactions
+  - Node.js # Backend runtime environment
+  - Web Scraping # Data extraction from various sources
+  - Express.js # Relevant backend framework for microservices development
+
+experience:
+  - role: Mobile Developer
+    company: Firefly Technologies
+    dates: "2025-03 – Present"
+    responsibilities:
+      - Spearheaded the development of mobile applications utilizing React Native for creating intuitive and responsive user interfaces.
+      - Engineered robust backend systems using Express.js and Nest.js, ensuring efficient data processing and API management.
+      - Actively contributed to the entire software development lifecycle, from initial design to deployment, adhering to agile methodologies.
+      - Collaborated closely with cross-functional teams to translate business requirements into scalable and maintainable code.
+      - Implemented rigorous testing protocols to guarantee the delivery of high-quality, bug-free applications.
+      - Continuously enhanced application performance through code optimization and adherence to best practices.
+
+projects:
+  - name: Blood Pressure Monitoring Web App
+    dates: "YYYY-MM – YYYY-MM"
+    responsibilities:
+      - Developed a web application using Next.js, Supabase, and Twilio to monitor daily blood pressure and suggest further steps.
+      - Implemented API integrations to connect with WhatsApp for seamless data collection and communication.
+
+  - name: Job Recruitment and Evaluation Web App
+    dates: "YYYY-MM – YYYY-MM"
+    responsibilities:
+      - Created a web application using Next.js, Supabase, and Gemini API for job recruiters to list jobs, generate candidate tests, and evaluate results.
+      - Integrated the Gemini API for intelligent test generation and evaluation, enhancing the recruitment process.
+
+education:
+  - degree: B.Tech in Computer Science and Engineering
+    institution: Thapar University, Patiala
+    dates: "2023-08 – Present"
+
+languages:
+  - English (Fluent)
+  - Hindi (Fluent)
+  - French (Conversational)

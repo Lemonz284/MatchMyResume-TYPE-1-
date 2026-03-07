@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>John Doe - Resume</title>
+    <style>
+        @page { margin: 10px; }
+        body {
+            font-family: "Times New Roman", Times, serif;
+            margin: 2rem 4rem;
+            color: #000;
+            font-size: 14px;
+            line-height: 1.4;
+        }
+        h1 { font-size: 28px; margin-bottom: 0.2rem; }
+        h2 { font-size: 18px; margin-top: 1.5rem; margin-bottom: 0.5rem; border-bottom: 1px solid #000; padding-bottom: 2px; }
+        h3 { font-size: 16px; margin: 0.5rem 0 0.2rem; }
+        .contact, .summary, .section { margin-bottom: 1rem; }
+        .contact p { margin: 0; text-align: center; }
+        .contact-links p { margin: 0; text-align: center; } /* Adjusted margin */
+        ul { margin: 0.5rem 0 0 1.5rem; padding: 0; }
+        li { margin-bottom: 0.2rem; }
+        .job-dates, .edu-dates { float: right; font-style: italic; font-size: 13px; }
+        .clear { clear: both; }
+        a { color: black; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .heading { text-align: center; display: flex; flex-direction: column; align-items: center; } /* Removed gap style */
+        .heading p { margin-top: 0px; }
+        .skills { display: flex; flex-wrap: wrap; }
+        .skills li { flex: 1 1 200px; } /* Adjusted flex basis for better spacing */
+    </style>
+</head>
+<body>
+
+    <div class="heading">
+        <h1>John Doe</h1>
+        <p><strong>Senior React Native Developer</strong></p>
+    </div>
+
+    <div class="contact">
+        <p>
+            Email: <a href="mailto:johndoe@example.com">johndoe@example.com</a> |
+            Phone: +91-9876543210 |
+            Location: India
+        </p>
+        <div class="contact-links">
+             <p>
+            
+                LinkedIn: <a href="your_linkedin_profile_url">your_linkedin_profile_url</a> | 
+            
+                GitHub: <a href="your_github_profile_url">your_github_profile_url</a>
+            
+             </p>
+        </div>
+    </div>
+
+    <div class="summary">
+        <h2>Summary</h2>
+        <p>A highly motivated and skilled Computer Science graduate with a B.Tech degree and a solid foundation in React Native, JavaScript, and mobile development. Possessing hands-on experience in building responsive UI components, integrating REST APIs, and optimizing code for performance. Eager to apply my knowledge and skills to significantly improve the performance, usability, and stability of a React Native codebase in a fast-paced startup environment. Demonstrated ability to work collaboratively within product, design, and backend teams, along with a strong desire to debug, resolve issues, and contribute to scalable solutions.
+</p>
+    </div>
+
+    <div class="section">
+        <h2>Skills</h2>
+        <ul class="skills">
+            
+            <li>React Native</li>
+            
+            <li>JavaScript</li>
+            
+            <li>Mobile Development (iOS & Android)</li>
+            
+            <li>Redux</li>
+            
+            <li>Firebase</li>
+            
+            <li>REST APIs</li>
+            
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Experience</h2>
+        
+        <h3>Web Developer Intern, WebCraft Solutions
+            <span class="job-dates">2023-12 – 2024-02</span>
+        </h3>
+        <ul>
+            
+            <li>Leveraged JavaScript and React to construct and implement interactive and visually appealing responsive UI components that significantly enhanced the user experience.</li>
+            
+            <li>Seamlessly integrated REST APIs, ensuring efficient data flow and optimal performance for web applications.</li>
+            
+            <li>Demonstrated meticulous attention to detail and adherence to coding best practices, resulting in high-quality, maintainable code.</li>
+            
+        </ul>
+        <div class="clear"></div>
+        
+        <h3>Software Development Intern, ABC Technologies
+            <span class="job-dates">2024-05 – 2024-07</span>
+        </h3>
+        <ul>
+            
+            <li>Actively participated in the development of essential internal tools, streamlining workflows and enhancing overall operational efficiency.</li>
+            
+            <li>Successfully optimized the performance of backend services, contributing to improved response times and enhanced system stability.</li>
+            
+            <li>Crafted modular and meticulously optimized C++ code, adhering to industry standards and best practices for maintainability and scalability.</li>
+            
+        </ul>
+        <div class="clear"></div>
+        
+    </div>
+
+    <div class="section">
+        <h2>Projects</h2>
+        
+        <h3>Resume Matcher Tool
+            <span class="job-dates">None</span>
+        </h3>
+        <ul>
+            
+            <li>Developed a Python-based NLP system designed to match resumes with job descriptions.</li>
+            
+        </ul>
+        <div class="clear"></div>
+        
+        <h3>Wordle-Style Puzzle Game in C++
+            <span class="job-dates">None</span>
+        </h3>
+        <ul>
+            
+            <li>Implemented the KMP algorithm for efficient pattern searching, enhancing the game's performance and user experience.</li>
+            
+            <li>Utilized Huffman coding to provide insightful hints, improving the player's ability to solve the puzzle.</li>
+            
+        </ul>
+        <div class="clear"></div>
+        
+    </div>
+
+    <div class="section">
+        <h2>Education</h2>
+        
+        <h3>B.Tech in Computer Science and Engineering, XYZ University
+            <span class="edu-dates">2021-2025</span>
+        </h3>
+        <div class="clear"></div>
+        
+    </div>
+
+    <div class="section">
+        <h2>Languages</h2>
+        <ul>
+            
+            <li>{'English': 'Fluent'}</li>
+            
+            <li>{'Hindi': 'Native'}</li>
+            
+        </ul>
+    </div>
+
+</body>
+</html>

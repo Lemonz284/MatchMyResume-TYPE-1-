@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>John Doe - Resume</title>
+    <style>
+        @page { margin: 10px; }
+        body {
+            font-family: "Times New Roman", Times, serif;
+            margin: 2rem 4rem;
+            color: #000;
+            font-size: 14px;
+            line-height: 1.4;
+        }
+        h1 { font-size: 28px; margin-bottom: 0.2rem; }
+        h2 { font-size: 18px; margin-top: 1.5rem; margin-bottom: 0.5rem; border-bottom: 1px solid #000; padding-bottom: 2px; }
+        h3 { font-size: 16px; margin: 0.5rem 0 0.2rem; }
+        .contact, .summary, .section { margin-bottom: 1rem; }
+        .contact p { margin: 0; text-align: center; }
+        .contact-links p { margin: 0; text-align: center; } /* Adjusted margin */
+        ul { margin: 0.5rem 0 0 1.5rem; padding: 0; }
+        li { margin-bottom: 0.2rem; }
+        .job-dates, .edu-dates { float: right; font-style: italic; font-size: 13px; }
+        .clear { clear: both; }
+        a { color: black; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .heading { text-align: center; display: flex; flex-direction: column; align-items: center; } /* Removed gap style */
+        .heading p { margin-top: 0px; }
+        .skills { display: flex; flex-wrap: wrap; }
+        .skills li { flex: 1 1 200px; } /* Adjusted flex basis for better spacing */
+    </style>
+</head>
+<body>
+
+    <div class="heading">
+        <h1>John Doe</h1>
+        <p><strong>Aspiring Full Stack Developer</strong></p>
+    </div>
+
+    <div class="contact">
+        <p>
+            Email: <a href="mailto:johndoe@example.com">johndoe@example.com</a> |
+            Phone: +91-9876543210 |
+            Location: India
+        </p>
+        <div class="contact-links">
+             <p>
+            
+                LinkedIn: <a href="linkedin.com/in/johndoe">linkedin.com/in/johndoe</a> | 
+            
+                GitHub: <a href="github.com/johndoe">github.com/johndoe</a>
+            
+             </p>
+        </div>
+    </div>
+
+    <div class="summary">
+        <h2>Summary</h2>
+        <p>A highly motivated and diligent Computer Science and Engineering graduate from XYZ University, possessing a solid foundation in software development principles and practices. Eager to leverage acquired knowledge and skills in Full Stack Development to contribute effectively to a dynamic and innovative team. Demonstrated proficiency in both front-end and back-end technologies, including HTML, CSS, JavaScript, React, and various programming languages. Seeking a challenging and rewarding opportunity to further enhance skills and gain practical experience in a real-world environment. A proactive problem-solver with a passion for learning and a commitment to producing high-quality, efficient, and maintainable code, ready to embrace new challenges and contribute to the success of the organization. A team player with excellent communication skills, eager to collaborate with experienced professionals and make a significant impact on projects.
+</p>
+    </div>
+
+    <div class="section">
+        <h2>Skills</h2>
+        <ul class="skills">
+            
+            <li>React</li>
+            
+            <li>JavaScript</li>
+            
+            <li>HTML</li>
+            
+            <li>CSS</li>
+            
+            <li>Python</li>
+            
+            <li>C++</li>
+            
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Experience</h2>
+        
+        <h3>Web Developer Intern, WebCraft Solutions
+            <span class="job-dates">2023-12 – 2024-02</span>
+        </h3>
+        <ul>
+            
+            <li>Developed responsive UI components, utilizing JavaScript and React, ensuring a seamless and engaging user experience across various devices and screen sizes.</li>
+            
+            <li>Integrated REST APIs, enabling efficient data exchange between the front-end and back-end systems, enhancing the functionality and performance of web applications.</li>
+            
+            <li>Collaborated with designers and other developers to translate UI/UX design wireframes into functional and visually appealing web pages, adhering to industry best practices and standards.</li>
+            
+            <li>Conducted thorough testing and debugging of web applications, identifying and resolving issues to ensure optimal performance and reliability.</li>
+            
+            <li>Contributed to the continuous improvement of the development process by actively participating in code reviews and providing constructive feedback to team members.</li>
+            
+        </ul>
+        <div class="clear"></div>
+        
+        <h3>Software Development Intern, ABC Technologies
+            <span class="job-dates">2024-05 – 2024-07</span>
+        </h3>
+        <ul>
+            
+            <li>Participated in the development of internal tools, streamlining workflows and improving overall team efficiency.</li>
+            
+            <li>Assisted in enhancing the performance of backend services, optimizing code and infrastructure to reduce latency and improve responsiveness.</li>
+            
+            <li>Developed modular and optimized C++ code, adhering to coding standards and best practices, ensuring maintainability and scalability.</li>
+            
+            <li>Conducted code reviews, providing valuable feedback to peers and contributing to the overall code quality of the project.</li>
+            
+            <li>Collaborated with senior developers to troubleshoot and resolve complex technical issues, enhancing problem-solving skills and technical expertise.</li>
+            
+        </ul>
+        <div class="clear"></div>
+        
+    </div>
+
+    <div class="section">
+        <h2>Projects</h2>
+        
+        <h3>Resume Matcher Tool
+            <span class="job-dates"></span>
+        </h3>
+        <ul>
+            
+            <li>Developed a Python-based NLP system designed to effectively match resumes with specific job descriptions, improving the efficiency of the recruitment process.</li>
+            
+        </ul>
+        <div class="clear"></div>
+        
+        <h3>Wordle-Style Puzzle Game in C++
+            <span class="job-dates"></span>
+        </h3>
+        <ul>
+            
+            <li>Implemented the Knuth-Morris-Pratt (KMP) algorithm to optimize pattern searching within the game, enhancing performance and responsiveness.</li>
+            
+        </ul>
+        <div class="clear"></div>
+        
+    </div>
+
+    <div class="section">
+        <h2>Education</h2>
+        
+        <h3>B.Tech in Computer Science and Engineering, XYZ University
+            <span class="edu-dates">2021 – 2025</span>
+        </h3>
+        <div class="clear"></div>
+        
+    </div>
+
+    <div class="section">
+        <h2>Languages</h2>
+        <ul>
+            
+            <li>{'English': 'Fluent'}</li>
+            
+            <li>{'Hindi': 'Native'}</li>
+            
+        </ul>
+    </div>
+
+</body>
+</html>

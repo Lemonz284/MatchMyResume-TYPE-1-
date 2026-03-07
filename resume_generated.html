@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ayush - Resume</title>
+    <style>
+        @page { margin: 10px; }
+        body {
+            font-family: "Times New Roman", Times, serif;
+            margin: 2rem 4rem;
+            color: #000;
+            font-size: 14px;
+            line-height: 1.4;
+        }
+        h1 { font-size: 28px; margin-bottom: 0.2rem; }
+        h2 { font-size: 18px; margin-top: 1.5rem; margin-bottom: 0.5rem; border-bottom: 1px solid #000; padding-bottom: 2px; }
+        h3 { font-size: 16px; margin: 0.5rem 0 0.2rem; }
+        .contact, .summary, .section { margin-bottom: 1rem; }
+        .contact p { margin: 0; text-align: center; }
+        .contact-links p { margin: 0; text-align: center; }
+        ul { margin: 0.5rem 0 0 1.5rem; padding: 0; }
+        li { margin-bottom: 0.2rem; }
+        .job-dates, .edu-dates { float: right; font-style: italic; font-size: 13px; }
+        .clear { clear: both; }
+        a { color: black; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .heading { text-align: center; display: flex; flex-direction: column; align-items: center; }
+        .heading p { margin-top: 0px; }
+        .skills { display: flex; flex-wrap: wrap; }
+        .skills li { flex: 1 1 200px; }
+    </style>
+</head>
+<body>
+
+    <div class="heading">
+        <h1>{NAME}</h1>
+        <p><strong>Aspiring Data Engineer</strong></p>
+    </div>
+
+    <div class="contact">
+        <p>
+            Email: <a href="mailto:ayushxyz@email.com">ayushxyz@email.com</a> |
+            Phone: +91 9876543210 |
+            Location: Patiala, India
+        </p>
+        <div class="contact-links">
+             <p>
+                GitHub: <a href="https://github.com/xyz123">https://github.com/xyz123</a> | 
+                LinkedIn: <a href="https://www.linkedin.com/in/xyz456/">https://www.linkedin.com/in/xyz456/</a> | 
+                Twitter: <a href="https://twitter.com/xyz789">https://twitter.com/xyz789</a>
+             </p>
+        </div>
+    </div>
+
+    <div class="summary">
+        <h2>Summary</h2>
+        <p>A highly motivated and enthusiastic second-year Computer Science and Engineering student at Thapar University, driven by a deep passion for technology and a strong interest in data engineering. Possessing a solid foundation in programming languages such as Python, JavaScript, and TypeScript, along with practical experience in web development frameworks like Next.js and React.js, and backend technologies like Node.js and Express.js. Eager to contribute to a dynamic team and leverage my skills to build and optimize data solutions in a fast-paced, results-driven environment. Seeking an opportunity to apply my skills and enthusiasm to real-world data engineering challenges, contributing to the development and operation of scalable and fault-tolerant big data platforms. Eager to expand my knowledge in big data technologies, work collaboratively, and learn from experienced professionals to achieve team objectives and contribute meaningfully to organizational success.
+</p>
+    </div>
+
+    <div class="section">
+        <h2>Skills</h2>
+        <ul class="skills">
+            <li>Python</li>
+            <li>JavaScript</li>
+            <li>TypeScript</li>
+            <li>Next.js</li>
+            <li>React.js</li>
+            <li>Node.js</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Experience</h2>
+        <h3>Mobile Developer, SageAI
+            <span class="job-dates">2025-03 – Present</span>
+        </h3>
+        <ul>
+            <li>Developing the frontend of a mobile application using React Native, gaining hands-on experience in building cross-platform applications.</li>
+            <li>Contributing to the backend development using Express.js and Nest.js, learning about server-side logic and API development, working with Javascript frameworks.</li>
+            <li>Collaborating with a team to design, develop, and implement features for the application, while understanding the software development lifecycle.</li>
+            <li>Actively participating in code reviews, contributing towards maintaining code quality and learning from peers.</li>
+            <li>Actively deploying software and doing monitoring.</li>
+        </ul>
+        <div class="clear"></div>
+    </div>
+
+    <div class="section">
+        <h2>Projects</h2>
+        <h3>Manga Downloader
+            <span class="job-dates">2023-07 – 2023-08</span>
+        </h3>
+        <ul>
+            <li>Developed a Python-based manga downloader that scrapes data from MangaFox and MangaPlus.</li>
+            <li>Utilized Beautiful Soup 4 for parsing HTML and extracting relevant information.</li>
+            <li>Implemented functionality to download manga chapters and compile them into PDF format.</li>
+        </ul>
+        <div class="clear"></div>
+
+        <h3>Hollow Knight Trainer
+            <span class="job-dates">2023-09 – 2023-10</span>
+        </h3>
+        <ul>
+            <li>Created a trainer application for the game Hollow Knight using Python.</li>
+            <li>Implemented features to assist players in acquiring all charms and upgrades.</li>
+            <li>Used PyAutoGUI to automate in-game actions and provide a user-friendly interface.</li>
+        </ul>
+        <div class="clear"></div>
+
+        <h3>Blood Pressure Monitoring Web App
+            <span class="job-dates">2024-01 – 2024-02</span>
+        </h3>
+        <ul>
+            <li>Developed a web application using Next.js to connect with WhatsApp for blood pressure monitoring.</li>
+            <li>Integrated Supabase for database management and user authentication.</li>
+            <li>Implemented Twilio for sending and receiving SMS messages via WhatsApp.</li>
+            <li>Designed the user interface and user experience for seamless monitoring of daily blood pressure readings.</li>
+        </ul>
+        <div class="clear"></div>
+
+        <h3>Job Recruitment and Evaluation Platform
+            <span class="job-dates">2024-05 – 2024-06</span>
+        </h3>
+        <ul>
+            <li>Built a web application that enables job recruiters to list jobs and their requirements.</li>
+            <li>Implemented functionality to generate tests for candidates based on job requirements.</li>
+            <li>Utilized Next.js, Supabase, and Gemini API for creating the platform.</li>
+            <li>Developed an evaluation system for candidates based on their performance in the generated tests.</li>
+        </ul>
+        <div class="clear"></div>
+    </div>
+
+    <div class="section">
+        <h2>Education</h2>
+        <h3>B.Tech in Computer Science and Engineering, Thapar University, Patiala
+            <span class="edu-dates">2023-08 – Present</span>
+        </h3>
+        <div class="clear"></div>
+    </div>
+
+    <div class="section">
+        <h2>Languages</h2>
+        <ul>
+            <li>English (Fluent)</li>
+            <li>Hindi (Fluent)</li>
+            <li>French (Conversational)</li>
+        </ul>
+    </div>
+
+</body>
+</html>

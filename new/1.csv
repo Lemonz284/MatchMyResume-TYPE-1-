@@ -1,0 +1,44 @@
+skills_list = [
+    # Programming Languages
+    'Python', 'Java', 'C++', 'C#', 'JavaScript', 'TypeScript', 'Go', 'Rust', 'Kotlin', 'Swift', 'Ruby', 'PHP', 'Scala', 'Perl', 'R', 'Matlab',
+
+    # Web Development
+    'HTML', 'CSS', 'React', 'Angular', 'Vue.js', 'Next.js', 'Node.js', 'Django', 'Flask', 'Express.js', 'Spring Boot', 'ASP.NET', 'Laravel',
+
+    # Machine Learning / AI / Data Science
+    'Machine Learning', 'Deep Learning', 'Artificial Intelligence', 'Computer Vision', 'NLP', 'TensorFlow', 'PyTorch',
+    'Keras', 'Scikit-Learn', 'OpenCV', 'Hugging Face', 'Transformers', 'XGBoost', 'LightGBM', 'Pandas', 'NumPy', 'Matplotlib', 'Seaborn',
+    'Artificial Intelligence Markup Language', 'Language Model', 'Claude', 'ChatGPT', 'Gemini',
+
+    # Databases
+    'MySQL', 'PostgreSQL', 'MongoDB', 'SQLite', 'Oracle', 'Redis', 'Cassandra', 'Elasticsearch', 'Firebase', 'Firestore', 'MS SQL Server', 'DynamoDB',
+
+    # Cloud Platforms
+    'AWS', 'Amazon Web Services', 'Azure', 'Google Cloud', 'GCP', 'IBM Cloud', 'Heroku', 'DigitalOcean',
+
+    # DevOps / Tools
+    'Docker', 'Kubernetes', 'Jenkins', 'Git', 'GitHub', 'Bitbucket', 'Terraform', 'Ansible', 'Prometheus', 'Grafana', 'CI/CD', 'Agile',
+    'Power BI', 'Tableau', 'Microsoft 365', 'Microsoft PowerApps', 'MS-Word', 'MS-Office', 'MS-Excel',
+
+    # Mobile App Development
+    'Android', 'iOS', 'Flutter', 'React Native', 'SwiftUI', 'Xamarin',
+
+    # UI/UX / Design
+    'Figma', 'Adobe XD', 'Adobe Photoshop', 'Illustrator', 'Sketch', 'UI & UX Design',
+
+    # Cybersecurity
+    'Ethical Hacking', 'Penetration Testing', 'Wireshark', 'Nmap', 'Burp Suite', 'Kali Linux',
+
+    # Big Data
+    'Hadoop', 'Spark', 'Kafka', 'Hive', 'Airflow',
+
+    # Content Creation / Writing
+    'Content Writing', 'Blogging', 'Creative Writing', 'Content Editing', 'Search Engine Optimization (SEO)',
+    'Google Analytics', 'English Proficiency (Spoken)', 'English Proficiency (Written)',
+
+    # Project Management / Soft Skills
+    'Business Analysis', 'Project Management', 'Scrum Master', 'Agile Methodology', 'Effective Communication',
+
+    # Certifications / Other
+    'Certificate', 'Letter of Recommendation', 'Flexible work hours', '5 days a week', 'Free snacks & beverages', 'Job offer', 'Informal dress code'
+]

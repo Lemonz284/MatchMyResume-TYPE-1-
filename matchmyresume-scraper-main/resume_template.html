@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ name }} - Resume</title>
+    <style>
+        @page { margin: 10px; }
+        body {
+            font-family: "Times New Roman", Times, serif;
+            margin: 2rem 4rem;
+            color: #000;
+            font-size: 14px;
+            line-height: 1.4;
+        }
+        h1 { font-size: 28px; margin-bottom: 0.2rem; }
+        h2 { font-size: 18px; margin-top: 1.5rem; margin-bottom: 0.5rem; border-bottom: 1px solid #000; padding-bottom: 2px; }
+        h3 { font-size: 16px; margin: 0.5rem 0 0.2rem; }
+        .contact, .summary, .section { margin-bottom: 1rem; }
+        .contact p { margin: 0; text-align: center; }
+        .contact-links p { margin: 0; text-align: center; } /* Adjusted margin */
+        ul { margin: 0.5rem 0 0 1.5rem; padding: 0; }
+        li { margin-bottom: 0.2rem; }
+        .job-dates, .edu-dates { float: right; font-style: italic; font-size: 13px; }
+        .clear { clear: both; }
+        a { color: black; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .heading { text-align: center; display: flex; flex-direction: column; align-items: center; } /* Removed gap style */
+        .heading p { margin-top: 0px; }
+        .skills { display: flex; flex-wrap: wrap; }
+        .skills li { flex: 1 1 200px; } /* Adjusted flex basis for better spacing */
+    </style>
+</head>
+<body>
+
+    <div class="heading">
+        <h1>{{ name }}</h1>
+        <p><strong>{{ title }}</strong></p>
+    </div>
+
+    <div class="contact">
+        <p>
+            Email: <a href="mailto:{{ contact.email }}">{{ contact.email }}</a> |
+            Phone: {{ contact.phone }} |
+            Location: {{ contact.location }}
+        </p>
+        <div class="contact-links">
+             <p>
+            {% for link in contact.links %}
+                {{ link.label }}: <a href="{{ link.url }}">{{ link.url }}</a>{% if not loop.last %} | {% endif %}
+            {% endfor %}
+             </p>
+        </div>
+    </div>
+
+    <div class="summary">
+        <h2>Summary</h2>
+        <p>{{ summary }}</p>
+    </div>
+
+    <div class="section">
+        <h2>Skills</h2>
+        <ul class="skills">
+            {% for skill in skills %}
+            <li>{{ skill }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Experience</h2>
+        {% for job in experience %}
+        <h3>{{ job.role }}, {{ job.company }}
+            <span class="job-dates">{{ job.dates }}</span>
+        </h3>
+        <ul>
+            {% for point in job.responsibilities %}
+            <li>{{ point }}</li>
+            {% endfor %}
+        </ul>
+        <div class="clear"></div>
+        {% endfor %}
+    </div>
+
+    <div class="section">
+        <h2>Projects</h2>
+        {% for project in projects %}
+        <h3>{{ project.name }}
+            <span class="job-dates">{{ project.dates }}</span>
+        </h3>
+        <ul>
+            {% for point in project.responsibilities %}
+            <li>{{ point }}</li>
+            {% endfor %}
+        </ul>
+        <div class="clear"></div>
+        {% endfor %}
+    </div>
+
+    <div class="section">
+        <h2>Education</h2>
+        {% for edu in education %}
+        <h3>{{ edu.degree }}, {{ edu.institution }}
+            <span class="edu-dates">{{ edu.dates }}</span>
+        </h3>
+        <div class="clear"></div>
+        {% endfor %}
+    </div>
+
+    <div class="section">
+        <h2>Languages</h2>
+        <ul>
+            {% for lang in languages %}
+            <li>{{ lang }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+
+</body>
+</html>
